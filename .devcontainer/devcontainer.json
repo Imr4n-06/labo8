@@ -1,0 +1,8 @@
+
+{
+  "name": "My App DevContainer",
+  "dockerComposeFile": "./docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "postCreateCommand": "cd api; npm install"
+}
